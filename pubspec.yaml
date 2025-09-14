@@ -1,0 +1,23 @@
+name: my_app
+description: A new Flutter project.
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Waterfall
+      fonts:
+        - asset: assets/fonts/waterfall.ttf
